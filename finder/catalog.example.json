@@ -1,0 +1,27 @@
+{
+  "parishes": [
+    {
+      "id": "example-parish",
+      "name": "Beispielpfarrei",
+      "aliases": ["Beispielort"],
+      "villages": ["Beispieldorf"],
+      "lat": 49.0,
+      "lon": 12.0,
+      "url": "https://example.org/parish/",
+      "books": [
+        {
+          "id": "example-1610",
+          "signature": "M 1",
+          "title": "Taufen, Trauungen und Sterbefälle",
+          "type": "Taufen, Trauungen, Sterbefälle",
+          "startYear": 1600,
+          "endYear": 1630,
+          "sourceUrl": "https://example.org/register/",
+          "pages": [
+            {"page": 1, "file": "scans/example/page_0001.jpg", "sourceUrl": "https://example.org/register/?pg=1"}
+          ]
+        }
+      ]
+    }
+  ]
+}

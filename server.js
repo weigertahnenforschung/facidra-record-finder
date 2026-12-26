@@ -15,7 +15,7 @@ if (fs.existsSync(envPath)) {
 }
 
 const app = express();
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 
 app.use(express.json({ limit: '10mb' }));
 app.use((req, res, next) => {
@@ -2365,6 +2365,8 @@ app.post('/api/stop', (req, res) => {
   res.json({ status: 'stopping' });
 });
 
-app.listen(PORT, () => {
+require('./finder/routes')(app);
+
+app.listen(PORT, process.env.HOST || '127.0.0.1', () => {
   console.log(`Matricula Scraper & KI-Viewer läuft auf: http://localhost:${PORT}`);
 });
