@@ -1,0 +1,13 @@
+{
+  "name": "matricula-scraper",
+  "version": "1.0.0",
+  "description": "Automatischer Matricula Online Seiten-Scraper und Offline-Buchdatenbank",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "playwright": "^1.49.0"
+  }
+}
